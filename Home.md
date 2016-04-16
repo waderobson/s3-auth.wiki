@@ -1,5 +1,5 @@
 # Overview
-S3-Auth allows mac clients a way to securely access our munki repo using amazons AWS4 rest api. 
+S3-Auth allows mac clients a way to securely access your munki repo using amazons AWS4 rest api. 
 
 ## Why?
 You might be asking yourself why? Why do I need this? I can think of 3 good reasons  
