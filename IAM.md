@@ -1,0 +1,1 @@
+To use this project properly you need to setup the proper access to your files. If you don't do this and someone gets your system access credentials you're gonna have a bad time. It is critical that you do this step.
