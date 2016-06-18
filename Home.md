@@ -23,9 +23,9 @@ You might be asking yourself why? Why do I need this? I can think of 3 good reas
 ##Getting Started
 What you need:  
 * An AWS account
-* A s3 bucket
+* A S3 bucket
 * IAM user with limited policy
-* Developement build of munki version 2.6.1.2721 or higher to use middleware. You can find that [here](https://munkibuilds.org/)
+* Munki version 2.7.0 or higher to use middleware. You can find that [here](https://github.com/munki/munki/releases)
 
 
 ###Installing
@@ -35,14 +35,14 @@ Copy `middleware_s3.py` into `/usr/local/munki/`
 ```!#bash
 sudo curl https://raw.githubusercontent.com/waderobson/s3-auth/master/middleware_s3.py -o /usr/local/munki/middleware_s3.py
 ```
-######Step 3:  
+######Step 2:  
 Setup your s3-auth preferences.  
 ```!#bash
 sudo defaults write /Library/Preferences/com.github.waderobson.s3-auth AccessKey 'AKIAIX2QPWZ7EXAMPLE'
 sudo defaults write /Library/Preferences/com.github.waderobson.s3-auth SecretKey 'z5MFJCcEyYBmh2BxbrlZBWNJ4izEXAMPLE'
 sudo defaults write /Library/Preferences/com.github.waderobson.s3-auth Region 'us-west-2'
 ```
-######Step 4:
+######Step 3:
 Change your repo to point to your s3 bucket.  
 ```!#bash
 sudo defaults write /Library/Preferences/ManagedInstalls SoftwareRepoURL  "https://S3_BUCKET_GOES_HERE.s3.amazonaws.com"
