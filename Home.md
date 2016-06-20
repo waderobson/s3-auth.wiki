@@ -4,9 +4,6 @@ S3-Auth allows munki clients to connect securely, and directly to a munki repo h
 # Overview
 Munki has a feature which enables Mac administrators to use middleware to change munki's HTTP request. S3-Auth uses this feature to create the HTTP headers necessary to authenticate to S3. The [Canonical URI](http://docs.aws.amazon.com/AmazonS3/latest/API/sig-v4-header-based-auth.html) is used to create a unique signature for each requested file/resource. The signature provides access to _only_ that resource for a 15 minute window.
 
-## Why?
-You might be asking yourself why? Why do I need this? I can think of 3 good reasons:  
-
 
 ##Getting Started
 What you need:  
