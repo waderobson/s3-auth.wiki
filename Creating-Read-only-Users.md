@@ -19,6 +19,15 @@ _Example IAM policy for read-only access._
         {
             "Effect": "Allow",
             "Action": [
+                "s3:GetBucketLocation"
+            ],
+            "Resource": [
+                "arn:aws:s3:::S3_BUCKET_GOES_HERE"
+            ]
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
                 "s3:GetObject"
             ],
             "Resource": "arn:aws:s3:::S3_BUCKET_GOES_HERE/*"
@@ -32,7 +41,7 @@ Now that we have the policy we can attach it to a user.
 1. Login to your [IAM Dashboard](https://console.aws.amazon.com/iam/home)
 2. Select **Users** on the left and then select **Create Users**.
 3. Enter a user name you want to user and make sure to leave the **Generate an access key for each user** checkbox checked, then select Create.
-4. Either chose to **Show User Security Credentials** or **Download Credentials**. It doesn't really matter just make a note of what they are because its the last time you'll be able to retrive them. When your done select **Close** 
+4. Either chose to **Show User Security Credentials** or **Download Credentials**. It doesn't really matter just make a note of what they are because its the last time you'll be able to retrive them. When your done select **Close**
 5. Select your newly created user from the list of users.
 6. Select the **Permissions** tab.
 7. Hit **Attach Policy** and then check the box next to the policy we created earlier and select **Attach Policy**
