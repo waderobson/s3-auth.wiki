@@ -2,7 +2,7 @@ You should also create a user with a policy that allows for uploads to your buck
 These credentials are not to be used on your clients.
 
 ### Create read-write policy
-Before we can create our read-only user we must create a policy.
+Before we can create our read-write user we must create a policy.
 
 1. Login to your [IAM Dashboard](https://console.aws.amazon.com/iam/home)
 2. Select **Policies** on the left and then select **Create Policy**.  
