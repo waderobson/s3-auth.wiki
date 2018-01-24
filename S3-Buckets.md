@@ -17,5 +17,5 @@ aws configure
 Once configured you'll be able to upload your Munki repo with this command. If you've used rsync before this should look familiar
 
 ```bash
-aws s3 sync /path/to/munki/ s3://<S3_BUCKET_GOES_HERE>/ --exclude '*.git/*' --exclude '.DS_Store' --delete
+aws s3 sync /path/to/munki/ s3://<S3_BUCKET_GOES_HERE>/ --exclude "*.git/*" --exclude "*.DS_Store*" --delete
 ```
